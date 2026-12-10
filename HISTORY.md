@@ -1,3 +1,7 @@
+## 1.0.28 (2026-12-10)
+
+* Adding support for Custom Fields on the Customer model
+
 ## 1.0.27 (2026-10-30)
 
 * Adding support for Invoice AllowOnlinePayPalPayment
